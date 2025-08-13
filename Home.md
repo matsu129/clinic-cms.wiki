@@ -6,17 +6,6 @@
 <title></title>
 <meta name="Generator" content="Cocoa HTML Writer">
 <meta name="CocoaVersion" content="2487.7">
-<style type="text/css">
-p.p1 {margin: 0.0px 0.0px 2.0px 0.0px; font: 16.0px 'Helvetica Neue'}
-p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'}
-p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px}
-p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 13.0px 'Helvetica Neue'}
-li.li2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'}
-span.s1 {font: 9.0px Menlo}
-table.t1 {border-collapse: collapse}
-td.td1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #9a9a9a #9a9a9a #9a9a9a #9a9a9a; padding: 1.0px 5.0px 1.0px 5.0px}
-ul.ul1 {list-style-type: disc}
-</style>
 </head>
 <body>
 <p class="p1">🎯<b> Project Overview: ClinicCMS (Working Title)</b></p>
