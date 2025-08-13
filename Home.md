@@ -3,7 +3,6 @@
 <head>
 
 <meta http-equiv="Content-Style-Type" content="text/css">
-<title></title>
 <meta name="Generator" content="Cocoa HTML Writer">
 <meta name="CocoaVersion" content="2487.7">
 </head>
