@@ -44,7 +44,6 @@ id, user_id, action_type, table_name, record_id, timestamp, description</p>
 <p class="p3"><br></p>
 <p class="p1">🧱<b> OOP Structure (Example Files)</b></p>
 <p class="p2">arduino</p>
-<p class="p2">コピーする編集する</p>
 <p class="p2">src/</p>
 <p class="p2">├── classes/</p>
 <p class="p2">│ <span class="Apple-converted-space">  </span>├── Database.php <span class="Apple-converted-space">          </span>// DB connection using PDO</p>
